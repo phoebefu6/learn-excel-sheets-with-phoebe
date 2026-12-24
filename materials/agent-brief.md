@@ -66,7 +66,7 @@ paragraph, or drop a component to fit.
   they are computed, so quote the map's exact figures.
 - Contested or missing evidence: teach the disagreement; never resolve what the literature has not.
 - Citations in the exact form of the map's appendix; anything marked reported is "reported".
-- NEVER "draw" or "draws"; say the mechanism ("decided by row order", "arbitrary", "a
+- Describe chance in plain words; say the mechanism ("decided by row order", "arbitrary", "a
   random draw"). A verbatim quoted title in curly quotes is the only exception.
 - Default to the English word. A Chinese term that is genuinely a name carries its English in
   brackets right after it, every occurrence.
